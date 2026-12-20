@@ -23,7 +23,7 @@ jobs:
       - uses: chethandvg/profilescape@v1
         with:
           cards: hero,socials,stats,3d,languages,repos,stack
-          repos: profilescape,breaking-the-sorting-barrier,Ollama.Net,LiveStreamApp
+          repos: patchdeck,soundcheck,profilescape,breaking-the-sorting-barrier,Ollama.Net,LiveStreamApp
           config: |
             {
               "options": {
