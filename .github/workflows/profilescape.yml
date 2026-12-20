@@ -39,6 +39,9 @@ jobs:
                   "icons": ["csharp", "dotnet", "blazor", "rust", "webassembly", "python", "javascript", "azure", "azuredevops", "databricks", "apachespark", "docker", "postgresql", "mysql", "githubactions", "git"],
                   "perRow": 8
                 },
+                "repos": {
+                  "count": 6
+                },
                 "socials": {
                   "links": {
                     "linkedin": "https://www.linkedin.com/in/chethan-d-v-aa4a55174/",
