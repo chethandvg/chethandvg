@@ -30,18 +30,20 @@ jobs:
                 "hero": {
                   "name": "Chethan D V",
                   "status": "open to remote opportunities · Berlin, DE",
-                  "chips": ["C# / .NET", "Blazor", "Azure", "Python", "ML / LLMs"],
+                  "chips": ["C# / .NET", "Blazor", "Azure", "Rust / WebAssembly", "Python", "ML / LLMs"],
                   "codeLanguage": "csharp",
                   "codeFile": "Program.cs",
                   "code": "var me = new Engineer\n{\n    Name   = \"Chethan D V\",\n    Base   = \"Berlin, DE\",\n    Stack  = [\".NET\", \"Azure\", \"AI\"],\n    Focus  = \"Scalable systems\",\n    Remote = true,\n};\nawait me.ShipAsync();"
                 },
                 "stack": {
-                  "icons": ["csharp", "dotnet", "blazor", "python", "javascript", "azure", "azuredevops", "databricks", "apachespark", "docker", "postgresql", "mysql", "githubactions", "git"],
-                  "perRow": 7
+                  "icons": ["csharp", "dotnet", "blazor", "rust", "webassembly", "python", "javascript", "azure", "azuredevops", "databricks", "apachespark", "docker", "postgresql", "mysql", "githubactions", "git"],
+                  "perRow": 8
                 },
                 "socials": {
                   "links": {
                     "linkedin": "https://www.linkedin.com/in/chethan-d-v-aa4a55174/",
+                    "orcid": "https://orcid.org/0009-0006-6099-343X",
+                    "website": "https://chethandvg.github.io",
                     "email": "chethandvg3@gmail.com"
                   }
                 }
