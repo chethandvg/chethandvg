@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/hero-dark.svg" />
-  <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/hero-light.svg" alt="Chethan D V: Software Engineer · .NET · Azure · Applied AI" width="100%" />
+  <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/hero-light.svg" alt="Chethan D V: Software Engineer · .NET · Azure · Rust · WebAssembly · Applied AI" width="100%" />
 </picture>
 
 <p align="center">
@@ -20,6 +20,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-linkedin-dark.svg" />
     <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-linkedin-light.svg" alt="LinkedIn" />
+  </picture>
+  </a>
+  <a href="https://orcid.org/0009-0006-6099-343X">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-orcid-dark.svg" />
+    <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-orcid-light.svg" alt="ORCID" />
+  </picture>
+  </a>
+  <a href="https://chethandvg.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-website-dark.svg" />
+    <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/social-website-light.svg" alt="Website" />
   </picture>
   </a>
   <a href="mailto:chethandvg3@gmail.com">
@@ -38,11 +50,11 @@ I'm a software engineer who likes turning complex problems into simple, fast sys
   <tr>
     <td width="33%" valign="top">
       <b>Building</b><br/>
-      <sub>Full-stack .NET platforms, headless commerce integrations and real-time cloud apps.</sub>
+      <sub>Full-stack .NET platforms, headless commerce integrations and real-time cloud apps, and <a href="https://chethandvg.github.io/patchdeck/">Patchdeck</a>, a modular DJ desk in the browser.</sub>
     </td>
     <td width="33%" valign="top">
       <b>Exploring</b><br/>
-      <sub>LLM tooling for .NET, AOT-friendly libraries and graph algorithms from recent research.</sub>
+      <sub>Sound on the browser's audio thread with Rust and WebAssembly, proofs in Lean 4, LLM tooling for .NET and graph algorithms from recent research.</sub>
     </td>
     <td width="33%" valign="top">
       <b>Looking for</b><br/>
@@ -55,7 +67,9 @@ I'm a software engineer who likes turning complex problems into simple, fast sys
 
 An open series of small repositories that turn the rhythms of life, from calcium pulses in a fertilised egg to the first heartbeat, into **proved maths, tested code and sound**. Every claim says how it is known: proved in Lean 4, verified, tested, referenced by DOI, or stated as an assumption.
 
-**Read the series:** [chethandvg.github.io/frequencies-of-life](https://chethandvg.github.io/frequencies-of-life/) · **First repositories:** [rhythm-units](https://github.com/chethandvg/rhythm-units) · [pitch-math](https://github.com/chethandvg/pitch-math) · [evidence-kernel](https://github.com/chethandvg/evidence-kernel)
+**11 libraries released**, each on crates.io, PyPI and npm, each with a DOI on Zenodo. **Now building:** [Patchdeck](https://chethandvg.github.io/patchdeck/), a modular DJ desk in the browser on its own Rust and WebAssembly sound engine.
+
+**Read the series:** [chethandvg.github.io/frequencies-of-life](https://chethandvg.github.io/frequencies-of-life/) · **ORCID:** [0009-0006-6099-343X](https://orcid.org/0009-0006-6099-343X) · **First repositories:** [rhythm-units](https://github.com/chethandvg/rhythm-units) · [pitch-math](https://github.com/chethandvg/pitch-math) · [evidence-kernel](https://github.com/chethandvg/evidence-kernel)
 
 ### Featured work
 
@@ -120,7 +134,7 @@ An open series of small repositories that turn the rhythms of life, from calcium
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/stack-dark.svg" />
-  <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/stack-light.svg" alt="Tech stack: C#, .NET, Blazor, Python, JavaScript, Azure, Azure DevOps, Databricks, Apache Spark, Docker, PostgreSQL, MySQL, GitHub Actions, Git" width="100%" />
+  <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/stack-light.svg" alt="Tech stack: C#, .NET, Blazor, Rust, WebAssembly, Python, JavaScript, Azure, Azure DevOps, Databricks, Apache Spark, Docker, PostgreSQL, MySQL, GitHub Actions, Git" width="100%" />
 </picture>
 
 ### Activity
