@@ -62,6 +62,24 @@ An open series of small repositories that turn the rhythms of life, from calcium
 <table>
   <tr>
     <td width="50%">
+      <a href="https://github.com/chethandvg/patchdeck">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/repo-chethandvg-patchdeck-dark.svg" />
+        <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/repo-chethandvg-patchdeck-light.svg" alt="Patchdeck" width="100%" />
+      </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/chethandvg/soundcheck">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/repo-chethandvg-soundcheck-dark.svg" />
+        <img src="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/repo-chethandvg-soundcheck-light.svg" alt="Soundcheck" width="100%" />
+      </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
       <a href="https://github.com/chethandvg/profilescape">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethandvg/chethandvg/profilescape-output/repo-chethandvg-profilescape-dark.svg" />
